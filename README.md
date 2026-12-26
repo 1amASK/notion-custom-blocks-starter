@@ -2,6 +2,8 @@
 
 Two mobile-first React blocks for [Notion Custom Blocks](https://developers.notion.com/):
 
+![Notion Custom Blocks preview](assets/preview.png)
+
 1. **Continue & Next** (`mediaLibrary`) — a media tracker that shows titles marked **Continue** or **Next**, compares your progress (**My Place**) with the latest available point (**Media Place**), flags titles you are behind on, and lets you filter by type or tag and update progress or status from the card.
 2. **Checklist** (`workOverlook`) — a date-grouped interactive checklist. Items marked **Doesn't apply** are hidden, **Done** items are struck through, and you can toggle Done directly on the card. Optional **Filter group** chips narrow the list.
 
