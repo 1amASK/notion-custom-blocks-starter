@@ -1,0 +1,228 @@
+{
+  "type": "worker",
+  "name": "Media Library",
+  "schema": {
+    "name": {
+      "name": "Name",
+      "type": "title"
+    },
+    "mediaType": {
+      "name": "Media Type",
+      "type": "multi_select"
+    },
+    "myStatus": {
+      "name": "My Status",
+      "type": "status",
+      "options": [
+        {
+          "id": "later",
+          "name": "Later"
+        },
+        {
+          "id": "check",
+          "name": "Check"
+        },
+        {
+          "id": "continue",
+          "name": "Continue"
+        },
+        {
+          "id": "next",
+          "name": "Next"
+        },
+        {
+          "id": "completed",
+          "name": "Completed"
+        },
+        {
+          "id": "dropped",
+          "name": "Dropped"
+        }
+      ]
+    },
+    "mediaStatus": {
+      "name": "Media Status",
+      "type": "status"
+    },
+    "myPlace": {
+      "name": "My Place",
+      "type": "rich_text"
+    },
+    "mediaPlace": {
+      "name": "Media Place",
+      "type": "rich_text"
+    },
+    "tags": {
+      "name": "Tags",
+      "type": "multi_select"
+    },
+    "note": {
+      "name": "Note",
+      "type": "rich_text"
+    },
+    "rating": {
+      "name": "Rating",
+      "type": "select"
+    }
+  },
+  "rows": [
+    {
+      "id": "m1",
+      "name": "Pride and Prejudice",
+      "mediaType": [
+        "Book"
+      ],
+      "myStatus": "Continue",
+      "mediaStatus": "Published",
+      "myPlace": "C12",
+      "mediaPlace": "C61",
+      "tags": [
+        "Classic",
+        "Romance"
+      ]
+    },
+    {
+      "id": "m2",
+      "name": "Frankenstein",
+      "mediaType": [
+        "Book"
+      ],
+      "myStatus": "Continue",
+      "mediaStatus": "Published",
+      "myPlace": "Part 2: ‘The Long Road’",
+      "mediaPlace": "Part 3: ‘The Return’",
+      "tags": [
+        "Classic",
+        "Gothic"
+      ],
+      "note": "rereading",
+      "rating": "5 Stars"
+    },
+    {
+      "id": "m3",
+      "name": "The Odyssey",
+      "mediaType": [
+        "Book"
+      ],
+      "myStatus": "Next",
+      "mediaStatus": "Published",
+      "myPlace": "C1|P14",
+      "mediaPlace": "C24|P320",
+      "tags": [
+        "Classic",
+        "Epic"
+      ]
+    },
+    {
+      "id": "m4",
+      "name": "Alice's Adventures in Wonderland",
+      "mediaType": [
+        "Book"
+      ],
+      "myStatus": "Later",
+      "mediaStatus": "Published",
+      "myPlace": "C2",
+      "mediaPlace": "C12",
+      "tags": [
+        "Classic",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "m5",
+      "name": "The Adventures of Sherlock Holmes",
+      "mediaType": [
+        "Book"
+      ],
+      "myStatus": "Completed",
+      "mediaStatus": "Published",
+      "myPlace": "C12",
+      "mediaPlace": "C12",
+      "tags": [
+        "Classic",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "m6",
+      "name": "The Lantern Keeper",
+      "mediaType": [
+        "Light Novel"
+      ],
+      "myStatus": "Continue",
+      "myPlace": "V2P1C1",
+      "mediaPlace": "V3P2C4",
+      "tags": [
+        "Fantasy",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "m7",
+      "name": "Harbor Lights",
+      "mediaType": [
+        "Anime"
+      ],
+      "myStatus": "Continue",
+      "mediaStatus": "Ongoing",
+      "myPlace": "S1E4",
+      "mediaPlace": "S1E12",
+      "tags": [
+        "Slice of Life"
+      ]
+    },
+    {
+      "id": "m8",
+      "name": "Paper Cranes",
+      "mediaType": [
+        "Manga"
+      ],
+      "myStatus": "Next",
+      "myPlace": "C3",
+      "mediaPlace": "C48",
+      "tags": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "m9",
+      "name": "Night Market",
+      "mediaType": [
+        "Webtoon"
+      ],
+      "myStatus": "Later",
+      "mediaStatus": "Hiatus",
+      "myPlace": "C2",
+      "mediaPlace": "C30",
+      "tags": [
+        "Mystery"
+      ]
+    },
+    {
+      "id": "m10",
+      "name": "Clockwork Garden",
+      "mediaType": [
+        "Manga"
+      ],
+      "myStatus": "Check",
+      "myPlace": "C9.1",
+      "mediaPlace": "C40",
+      "tags": [
+        "Comedy"
+      ]
+    },
+    {
+      "id": "m11",
+      "name": "A Study in Sample Progress",
+      "mediaType": [
+        "Web Novel"
+      ],
+      "myStatus": "Continue",
+      "myPlace": "C39/52",
+      "mediaPlace": "C52/52",
+      "tags": [
+        "Adventure"
+      ]
+    }
+  ]
+}

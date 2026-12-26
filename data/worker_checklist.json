@@ -1,0 +1,187 @@
+{
+  "type": "worker",
+  "name": "Checklist",
+  "schema": {
+    "item": {
+      "name": "Item",
+      "type": "title"
+    },
+    "date": {
+      "name": "Date",
+      "type": "date"
+    },
+    "when": {
+      "name": "When",
+      "type": "rich_text"
+    },
+    "done": {
+      "name": "Done",
+      "type": "checkbox"
+    },
+    "doesntApply": {
+      "name": "Doesn't apply",
+      "type": "checkbox"
+    },
+    "kind": {
+      "name": "Kind",
+      "type": "select"
+    },
+    "filterGroup": {
+      "name": "Filter group",
+      "type": "select"
+    },
+    "order": {
+      "name": "Order",
+      "type": "number"
+    }
+  },
+  "rows": [
+    {
+      "id": "c1",
+      "item": "Send the weekly project update",
+      "kind": "Task",
+      "filterGroup": "Work",
+      "when": "Today",
+      "order": 1,
+      "done": false,
+      "doesntApply": false,
+      "date": {
+        "start": "2026-12-28"
+      }
+    },
+    {
+      "id": "c2",
+      "item": "Review pull requests before standup",
+      "kind": "Task",
+      "filterGroup": "Work",
+      "when": "Today · 0930",
+      "order": 2,
+      "done": true,
+      "doesntApply": false,
+      "date": {
+        "start": "2026-12-28"
+      }
+    },
+    {
+      "id": "c3",
+      "item": "Grocery run: vegetables, rice, and fruit",
+      "kind": "Task",
+      "filterGroup": "Errands",
+      "when": "Today · 1800",
+      "order": 3,
+      "done": false,
+      "doesntApply": false,
+      "date": {
+        "start": "2026-12-28"
+      }
+    },
+    {
+      "id": "c4",
+      "item": "Library is closed for inventory on Dec 30",
+      "kind": "Note",
+      "filterGroup": "General",
+      "when": "Wed, Dec 30",
+      "order": 4,
+      "done": false,
+      "doesntApply": false,
+      "date": {
+        "start": "2026-12-30"
+      }
+    },
+    {
+      "id": "c5",
+      "item": "Book dentist appointment",
+      "kind": "Task",
+      "filterGroup": "Personal",
+      "when": "Thu, Dec 31",
+      "order": 5,
+      "done": false,
+      "doesntApply": false,
+      "date": {
+        "start": "2026-12-31"
+      }
+    },
+    {
+      "id": "c6",
+      "item": "Optional team lunch (skipping this week)",
+      "kind": "Note",
+      "filterGroup": "Work",
+      "when": "Thu, Dec 31 · 1200",
+      "order": 6,
+      "done": false,
+      "doesntApply": true,
+      "date": {
+        "start": "2026-12-31"
+      }
+    },
+    {
+      "id": "c7",
+      "item": "Renew library card",
+      "kind": "Task",
+      "filterGroup": "Errands",
+      "when": "Fri, Jan 1",
+      "order": 7,
+      "done": false,
+      "doesntApply": false,
+      "date": {
+        "start": "2027-01-01"
+      }
+    },
+    {
+      "id": "c8",
+      "item": "Plan the January reading list",
+      "kind": "Task",
+      "filterGroup": "Personal",
+      "when": "Sat, Jan 2",
+      "order": 8,
+      "done": false,
+      "doesntApply": false,
+      "date": {
+        "start": "2027-01-02"
+      }
+    },
+    {
+      "id": "c9",
+      "item": "Community center swim session",
+      "kind": "Note",
+      "filterGroup": "General",
+      "when": "Tue, Jan 5 · 0700",
+      "order": 9,
+      "done": false,
+      "doesntApply": false,
+      "date": {
+        "start": "2027-01-05"
+      }
+    },
+    {
+      "id": "c10",
+      "item": "Sort old receipts",
+      "kind": "Task",
+      "filterGroup": "Personal",
+      "when": "Someday",
+      "order": 10,
+      "done": false,
+      "doesntApply": false
+    },
+    {
+      "id": "c11",
+      "item": "Water the plants",
+      "kind": "Task",
+      "filterGroup": "Home",
+      "when": "This week",
+      "order": 11,
+      "done": true,
+      "doesntApply": false
+    },
+    {
+      "id": "c12",
+      "item": "Archive last quarter's notes",
+      "kind": "Task",
+      "filterGroup": "Work",
+      "when": "Next week",
+      "order": 12,
+      "done": false,
+      "doesntApply": true
+    }
+  ]
+}

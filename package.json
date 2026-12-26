@@ -1,0 +1,32 @@
+{
+  "name": "notion-custom-blocks-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && npm run build:blocks",
+    "build:blocks": "vite build --config blocks/work-overlook/vite.config.ts && vite build --config blocks/media-library/vite.config.ts",
+    "check": "tsc --noEmit && tsc -p blocks/work-overlook/tsconfig.json --noEmit && tsc -p blocks/media-library/tsconfig.json --noEmit",
+    "dev": "ntn workers customblocks dev"
+  },
+  "engines": {
+    "node": ">=22.23.4",
+    "npm": ">=10.9.9"
+  },
+  "devDependencies": {
+    "@notionhq/custom-blocks": "^0.10.3",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4"
+  },
+  "dependencies": {
+    "@notionhq/workers": ">=0.0.0"
+  },
+  "description": "Mobile-first React Notion Custom Blocks starter: Continue & Next media tracker with progress parser + date-grouped interactive checklist.",
+  "license": "MIT"
+}
